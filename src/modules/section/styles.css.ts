@@ -54,21 +54,6 @@ export const splitMain = style({
   minWidth: 0,
 });
 
-/** A label/value row on a hairline, used by the tools, stack and education lists. */
-export const row = style({
-  display: "grid",
-  gridTemplateColumns: "minmax(0, 160px) minmax(0, 1fr)",
-  gap: "4px 24px",
-  padding: "18px 0",
-  borderTop: `1px solid ${colors.line}`,
-  selectors: {
-    "&:last-child": { borderBottom: `1px solid ${colors.line}` },
-  },
-  "@media": {
-    [`(max-width: ${breakpoint})`]: { gridTemplateColumns: "minmax(0, 1fr)" },
-  },
-});
-
 export const rowLabel = style({
   color: colors.text,
 });

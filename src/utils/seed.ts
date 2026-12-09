@@ -10,7 +10,7 @@ const seed: Record<string, SeedDoc[]> = {
     {
       id: "home",
       intro:
-        "Seven years on health insurance, hospitality and membership rewards apps in Hong Kong. Now in Copenhagen, building AI meeting notes at Jurnie.",
+        "Seven years on healthcare, hospitality and membership rewards apps in Hong Kong. Now in Copenhagen, studying for an MSc at DTU and building AI meeting notes part-time at Jurnie.",
       experienceIntro:
         "Four teams since 2019, from a clinic CMS in Hong Kong to meeting notes in Copenhagen.",
     },
@@ -91,7 +91,7 @@ const seed: Record<string, SeedDoc[]> = {
     {
       id: "jurnie",
       role: "Software Engineer",
-      company: "Jurnie",
+      company: "Jurnie ApS",
       location: "Copenhagen",
       workMode: "hybrid, part-time",
       start: "2026-08-01",
@@ -103,7 +103,7 @@ const seed: Record<string, SeedDoc[]> = {
       id: "sfbyuwHxQNDgsHL197QN",
       role: "Software Engineer",
       company: "Melco Resorts & Entertainment",
-      companyShort: "Melco",
+      companyShort: "Melco Resorts",
       location: "Hong Kong",
       workMode: "remote",
       start: "2024-03-01",
@@ -136,27 +136,6 @@ const seed: Record<string, SeedDoc[]> = {
     },
   ],
   [AppCollection.Tools]: [
-    {
-      id: "t1",
-      group: "ai",
-      name: "AI Coding Agents",
-      detail: "Claude Code, GitHub Copilot and the like do the typing; I own the direction",
-      order: 1,
-    },
-    {
-      id: "t2",
-      group: "ai",
-      name: "Problem First",
-      detail: "Agree on the problem and what done looks like before building",
-      order: 2,
-    },
-    {
-      id: "t3",
-      group: "ai",
-      name: "Quality Owned",
-      detail: "Every change is tested and reviewed before it ships",
-      order: 3,
-    },
     {
       id: "t5",
       group: "stack",

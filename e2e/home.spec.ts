@@ -15,7 +15,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test("hero shows the pitch, the Now card and the actions", async ({ page }) => {
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("actually use");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("mobile, web and desktop");
   await expect(page.getByText(/^Now$/)).toBeVisible();
   await expect(page.getByRole("link", { name: "See my work" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Email Benny" }).first()).toHaveAttribute(

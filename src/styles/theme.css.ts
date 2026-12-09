@@ -26,7 +26,7 @@ export const hairline = {
 // screen-sized layer inside the band: it stays in view through long sections, only paints
 // inside its band, and scrolls on the compositor (no per-frame repaint, unlike a fixed
 // background). Spread it into the band's style; the band must be a flex column (sections are).
-export const glow = (x: string, y: string, size = "38% 55%", strength = 0.09) => ({
+export const glow = (x: string, y: string, size: string, strength: number) => ({
   // A band shorter than the screen would let the glow layer hang past it and lengthen the page;
   // clip (unlike hidden) is not a scroll container, so the sticky layer still follows the viewport
   overflow: "clip" as const,
@@ -46,10 +46,9 @@ export const glow = (x: string, y: string, size = "38% 55%", strength = 0.09) =>
   },
 });
 
-export const fonts = {
-  display: `var(--font-display), ui-sans-serif, system-ui, sans-serif`,
-  body: `var(--font-body), ui-sans-serif, system-ui, sans-serif`,
-};
+// One family for headings and text; hierarchy comes from size and colour
+const sans = `var(--font-sans), ui-sans-serif, system-ui, sans-serif`;
+export const fonts = { display: sans, body: sans };
 
 export const radii = {
   button: "10px",

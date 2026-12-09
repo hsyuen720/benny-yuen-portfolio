@@ -1,15 +1,6 @@
-import { keyframes, style } from "@vanilla-extract/css";
+import { style } from "@vanilla-extract/css";
 
-import {
-  breakpoint,
-  colors,
-  glow,
-  ease,
-  fonts,
-  layout,
-  radii,
-  reducedMotion,
-} from "~/styles/theme.css";
+import { breakpoint, colors, glow, fonts, layout, radii } from "~/styles/theme.css";
 
 export const band = style({
   position: "relative",
@@ -65,7 +56,7 @@ export const author = style({
 });
 
 export const headline = style({
-  maxWidth: "17ch",
+  maxWidth: "20ch",
   fontFamily: fonts.display,
   fontSize: "clamp(40px, 5.4vw, 76px)",
   fontWeight: 500,
@@ -83,35 +74,6 @@ export const intro = style({
   color: colors.text2,
   fontSize: "18px",
   lineHeight: 1.55,
-});
-
-export const stats = style({
-  display: "flex",
-  flexWrap: "wrap",
-  gap: "12px 40px",
-  paddingTop: "20px",
-  borderTop: `1px solid ${colors.line}`,
-  maxWidth: "34rem",
-});
-
-// Value above label, while the dt stays first for screen readers
-export const stat = style({
-  display: "flex",
-  flexDirection: "column-reverse",
-  gap: "2px",
-});
-
-export const statValue = style({
-  fontFamily: fonts.display,
-  fontSize: "28px",
-  lineHeight: 1.1,
-  letterSpacing: "-0.02em",
-  color: colors.text,
-});
-
-export const statLabel = style({
-  fontSize: "14px",
-  color: colors.muted,
 });
 
 export const actions = style({
@@ -151,12 +113,8 @@ export const photo = style({
   objectPosition: "50% 28%",
   borderRadius: radii.card,
   position: "relative",
-});
-
-const pulse = keyframes({
-  "0%": { boxShadow: `0 0 0 0 rgba(255, 183, 3, 0.55)` },
-  "70%": { boxShadow: `0 0 0 10px rgba(255, 183, 3, 0)` },
-  "100%": { boxShadow: `0 0 0 0 rgba(255, 183, 3, 0)` },
+  // Holds the photo's place while it loads
+  backgroundColor: colors.card,
 });
 
 // "Now" card overlapping the photo's lower-left corner, fed by the current experience
@@ -185,10 +143,6 @@ export const nowDot = style({
   height: "8px",
   borderRadius: "50%",
   backgroundColor: colors.gold,
-  animation: `${pulse} 2.4s ${ease} infinite`,
-  "@media": {
-    [reducedMotion]: { animation: "none" },
-  },
 });
 
 export const nowLabel = style({

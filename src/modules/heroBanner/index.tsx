@@ -10,7 +10,7 @@ import type { IExperience, IHomeContent } from "~/types/data";
 import getCollection from "~/utils/getCollection";
 import getDocument from "~/utils/getDocument";
 import getStorageUrl from "~/utils/getStorageUrl";
-import { careerStats, currentExperience, roleLine, toExperience } from "~/utils/normalize";
+import { currentExperience, roleLine, toExperience } from "~/utils/normalize";
 
 import * as styles from "./styles.css";
 import Section from "../section";
@@ -24,12 +24,6 @@ const HeroBanner = async () => {
   ]);
   const photo = await getStorageUrl(t("photoPath"));
   const experiences = docs.map(toExperience);
-  const { years, teams } = careerStats(experiences, new Date());
-  // Both come from the experience documents, so they never go stale
-  const stats = [
-    { value: years > 0 ? `${years}+` : "", label: t("years") },
-    { value: teams > 0 ? String(teams) : "", label: t("teams") },
-  ].filter((stat) => stat.value);
   // The card hides when every job has ended
   const current = currentExperience(experiences);
   // Follows the current job; the copy is the fallback between jobs
@@ -46,14 +40,6 @@ const HeroBanner = async () => {
           {t.rich("headline", { em: (chunks) => <em className={styles.accent}>{chunks}</em> })}
         </h1>
         <p className={styles.intro}>{content?.intro || t("intro")}</p>
-        <dl className={styles.stats}>
-          {stats.map((stat) => (
-            <div key={stat.label} className={styles.stat}>
-              <dt className={styles.statLabel}>{stat.label}</dt>
-              <dd className={styles.statValue}>{stat.value}</dd>
-            </div>
-          ))}
-        </dl>
         <div className={styles.actions}>
           <Button variant="primary" href={`#${PortfolioSection.Projects}`}>
             {t("cta")}
@@ -71,6 +57,7 @@ const HeroBanner = async () => {
           height={475}
           sizes="(max-width: 720px) 100vw, 380px"
           priority
+          draggable={false}
         />
         {current ? (
           <p className={styles.now}>
