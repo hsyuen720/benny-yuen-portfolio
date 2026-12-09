@@ -1,6 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { Figtree, Instrument_Sans } from "next/font/google";
+import { Instrument_Sans } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getTranslations, getMessages, setRequestLocale } from "next-intl/server";
 
@@ -66,18 +66,11 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
   };
 }
 
-const display = Instrument_Sans({
+const sans = Instrument_Sans({
   weight: ["400", "500"],
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-display",
-});
-
-const body = Figtree({
-  weight: ["400", "500"],
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-body",
+  variable: "--font-sans",
 });
 
 type AppLayoutProps = Readonly<{ children: React.ReactNode; params: Promise<{ locale: string }> }>;
@@ -97,7 +90,7 @@ export default async function AppLayout(props: AppLayoutProps) {
           crossOrigin="anonymous"
         />
       </head>
-      <body className={`${display.variable} ${body.variable}`}>
+      <body className={sans.variable}>
         <NextIntlClientProvider locale={params.locale} messages={messages}>
           {children}
           <SpeedInsights />

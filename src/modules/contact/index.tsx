@@ -1,4 +1,3 @@
-import clsx from "clsx";
 import { getTranslations } from "next-intl/server";
 
 import HairlineFigure from "~/components/hairlineFigure";
@@ -19,7 +18,7 @@ const Contact = async () => {
     <>
       <Section
         id={PortfolioSection.Contact}
-        className={clsx(sectionStyles.deep, styles.band)}
+        className={sectionStyles.deep}
         innerClassName={styles.inner}
       >
         <div className={styles.content}>

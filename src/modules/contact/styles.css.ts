@@ -1,10 +1,6 @@
 import { style } from "@vanilla-extract/css";
 
-import { breakpoint, colors, glow, layout } from "~/styles/theme.css";
-
-export const band = style({
-  ...glow("72%", "50%"),
-});
+import { breakpoint, colors, layout } from "~/styles/theme.css";
 
 export const inner = style({
   display: "grid",

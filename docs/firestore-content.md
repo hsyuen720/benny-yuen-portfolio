@@ -63,18 +63,15 @@ web app and the Tauri desktop client for AI meeting transcription and notes."), 
 
 One document per row.
 
-| Field    | Type                | Sample                                       |
-| -------- | ------------------- | -------------------------------------------- |
-| `group`  | `"ai"` or `"stack"` | ai                                           |
-| `name`   | string              | Claude Code                                  |
-| `detail` | string              | My main coding agent, on Treklay and at work |
-| `order`  | number              | 1                                            |
+| Field    | Type      | Sample                            |
+| -------- | --------- | --------------------------------- |
+| `group`  | `"stack"` | stack                             |
+| `name`   | string    | Web                               |
+| `detail` | string    | TypeScript, React, Next.js, Tauri |
+| `order`  | number    | 1                                 |
 
 Sample rows from the design:
 
-- ai: Claude Code / Specs first ("Every task starts as a written spec before any prompt") / Agent
-  pipeline ("A developer agent builds, a QA agent checks, I review") / Parallel work ("Git
-  worktrees so several agents can work at once").
 - stack: Web ("TypeScript, React, Next.js, Tauri") / Mobile ("React Native, Expo, Detox,
   Fastlane") / Server ("Node.js, NestJS, Firebase").
 

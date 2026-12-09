@@ -2,7 +2,7 @@
   "common": {
     "author": "Benny Yuen",
     "title": "Benny Yuen, Software Engineer",
-    "description": "Benny Yuen is a software engineer in Copenhagen who builds React, React Native and Next.js apps.",
+    "description": "Benny Yuen is a software engineer in Copenhagen who builds mobile, web and desktop apps.",
 
     "date": {
       "present": "present"
@@ -18,13 +18,11 @@
     },
     "heroBanner": {
       "role": "Software Engineer, Copenhagen",
-      "headline": "I ship mobile and web apps people <em>actually use</em>.",
-      "years": "years shipping",
-      "teams": "product teams",
+      "headline": "I build apps for <em>mobile, web and desktop</em>.",
       "cta": "See my work",
       "now": "Now",
       "at": "{role} at {company}",
-      "intro": "Seven years on health insurance, hospitality and membership rewards apps in Hong Kong. Now in Copenhagen, building AI meeting notes at Jurnie.",
+      "intro": "Seven years on healthcare, hospitality and membership rewards apps in Hong Kong. Now in Copenhagen, studying for an MSc at DTU and building AI meeting notes part-time at Jurnie.",
       "photoPath": "assets/picture-in-hero-banner.jpeg",
       "photoAlt": "Benny Yuen"
     },
@@ -35,7 +33,7 @@
     },
     "projects": {
       "title": "Projects",
-      "subtitle": "Apps, libraries and tools I design, build and maintain on my own.",
+      "subtitle": "Side projects I build and maintain on my own.",
       "more": "More Projects",
       "showAll": "Show all projects",
       "code": "Code",
@@ -46,8 +44,7 @@
     },
     "tools": {
       "title": "How I build",
-      "description": "I build with an agentic workflow: agents do the typing, I own the spec and the review, so products ship quickly and correctly.",
-      "ai": "Agentic Workflow",
+      "description": "Claude Code and GitHub Copilot write most of my code now. I write the spec first, read every diff and don't merge without tests.",
       "stack": "Stack"
     },
     "experience": {
@@ -63,7 +60,7 @@
     },
     "contact": {
       "title": "Get in Touch",
-      "description": "Open to on-site, hybrid and remote roles. Email is the fastest way to reach me.",
+      "description": "Based in Copenhagen and open to roles here or remote. Email is the fastest way to reach me.",
       "copyright": "© {year} {name}"
     }
   }

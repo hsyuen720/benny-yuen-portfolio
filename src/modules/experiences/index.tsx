@@ -49,7 +49,7 @@ const Experiences = async () => {
   return (
     <Section
       id={PortfolioSection.Experience}
-      className={clsx(sectionStyles.deep, styles.band)}
+      className={sectionStyles.deep}
       innerClassName={sectionStyles.split}
     >
       <div className={clsx(sectionStyles.splitAside, styles.aside)}>

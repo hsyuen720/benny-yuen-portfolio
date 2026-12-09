@@ -1,6 +1,6 @@
 import { style } from "@vanilla-extract/css";
 
-import { breakpoint, glow } from "~/styles/theme.css";
+import { breakpoint } from "~/styles/theme.css";
 
 export const inner = style({
   display: "flex",
@@ -22,9 +22,4 @@ export const subtitle = style({
   "@media": {
     [`(max-width: ${breakpoint})`]: { whiteSpace: "normal" },
   },
-});
-
-// Static warm light behind the section's figure
-export const band = style({
-  ...glow("50%", "55%", "55% 50%", 0.08),
 });
