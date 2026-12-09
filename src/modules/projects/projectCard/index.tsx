@@ -40,6 +40,7 @@ const ProjectCard = (props: ProjectCardProps) => {
             alt=""
             fill
             sizes="(max-width: 720px) 100vw, 560px"
+            draggable={false}
           />
         ) : (
           <HairlineFigure className={styles.figure} figure="Exploded" label={title} />

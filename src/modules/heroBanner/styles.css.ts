@@ -113,6 +113,8 @@ export const photo = style({
   objectPosition: "50% 28%",
   borderRadius: radii.card,
   position: "relative",
+  // Holds the photo's place while it loads
+  backgroundColor: colors.card,
 });
 
 // "Now" card overlapping the photo's lower-left corner, fed by the current experience

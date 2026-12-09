@@ -57,6 +57,7 @@ const HeroBanner = async () => {
           height={475}
           sizes="(max-width: 720px) 100vw, 380px"
           priority
+          draggable={false}
         />
         {current ? (
           <p className={styles.now}>
