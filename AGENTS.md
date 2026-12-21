@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to coding agents (Claude Code, Codex, Antigravity, Grok Build, etc.) when working with code in this repository.
 
 ## Commands
 
@@ -61,3 +61,17 @@ All imports use `~/` prefix mapped to `src/` subdirectories: `~/components/*`, `
 - **Dates** are formatted in the `Europe/Copenhagen` time zone (`formatMonthYear`, `yearOf` in `normalize.ts`).
 - **Secrets** are referenced by name only in code, workflows and docs.
 - **Node >= 22.0.0 required**
+
+## Skills
+
+Detailed pattern guides live in `.claude/skills/<name>/SKILL.md` (Agent Skills format: YAML front matter plus Markdown). Claude Code loads them automatically; other agents should read the matching file before working in that area.
+
+| Skill                  | Read it when                                                                                                               |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `firebase-patterns`    | Using `getCollection` / `getDocument` / `getStorageUrl`, adding a Firestore collection, cache invalidation, Firebase types |
+| `i18n-patterns`        | Adding translation keys, locale routing, locale-aware dates/numbers, remote translation files                              |
+| `nextjs-patterns`      | App Router layouts, server/client boundaries, caching, revalidation, metadata, images, middleware, deployment config       |
+| `react-best-practices` | Writing, reviewing or refactoring components, data fetching, re-renders, bundle size                                       |
+| `testing-patterns`     | Writing or fixing Jest + React Testing Library tests                                                                       |
+| `vanilla-extract-css`  | Writing `*.css.ts` files, theme tokens, responsive styles, animations                                                      |
+| `frontend-design`      | Building new UI that needs a distinctive, production-grade look                                                            |
